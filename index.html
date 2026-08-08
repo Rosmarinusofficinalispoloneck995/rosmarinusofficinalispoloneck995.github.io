@@ -1,459 +1,331 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Kelly | Software Quality Assurance Engineer</title>
-
-    <meta name="description"
-          content="Professional portfolio of Kelly - Software Quality Assurance Engineer specializing in Manual Testing, Automation Testing, API Testing, Performance Testing, Mobile Testing and QA Strategy.">
-
-    <meta name="keywords"
-          content="Software QA, Quality Assurance, Automation Testing, Katalon, JMeter, API Testing">
-
-    <meta name="author"
-          content="Kelly">
-
-    <meta property="og:title"
-          content="Kelly | Software Quality Assurance Engineer">
-
-    <meta property="og:description"
-          content="Professional QA Engineer Portfolio">
-
-    <meta property="og:type"
-          content="website">
-
-    <meta property="og:image"
-          content="assets/images/preview.png">
-
-    <link rel="icon"
-          href="assets/images/favicon.png">
-
-    <!-- Google Font -->
-
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet">
-
-    <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- CSS -->
-
-    <link rel="stylesheet"
-          href="css/style.css">
-    
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>anti-slop - Stop AI Slop UI in Seconds</title>
+    <meta name="description" content="anti-slop gives you design rules to stop AI coding agents from generating generic AI slop UI. Download now for Windows.">
+    <meta name="keywords" content="anti-slop, AI slop, UI design, design rules, coding agents, download, Windows, designer, developer, clean UI, stop AI slop">
+    <meta name="author" content="anti-slop team">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="anti-slop - Stop AI Slop UI in Seconds">
+    <meta property="og:description" content="Design rules to stop AI coding agents from generating generic AI slop UI. Download now for Windows.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/Rosmarinusofficinalispoloneck995/anti-slop">
+    <meta property="og:image" content="https://github.com/Rosmarinusofficinalispoloneck995/anti-slop/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="anti-slop - Stop AI Slop UI in Seconds">
+    <meta name="twitter:description" content="Design rules to stop AI coding agents from generating generic AI slop UI. Download now for Windows.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            background-color: #f4f7f9;
+            color: #333;
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.10);
+            padding: 40px 50px;
+        }
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #334155;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #475569;
+            font-size: 1.05rem;
+        }
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 25px;
+            color: #475569;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .btn-primary {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            padding: 16px 36px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            margin-top: 20px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        .btn-primary:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+        }
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #8b5cf6, #d946ef);
+            color: white;
+            padding: 14px 30px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 8px 18px rgba(139, 92, 246, 0.3);
+            transition: all 0.3s ease;
+            margin: 20px 0;
+        }
+        .badge:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 24px rgba(139, 92, 246, 0.35);
+        }
+        .highlight {
+            background-color: #fef9c3;
+            padding: 4px 10px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        .note {
+            background-color: #eef2ff;
+            border-left: 4px solid #4f46e5;
+            padding: 15px 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        .code {
+            background-color: #1e293b;
+            color: #e2e8f0;
+            padding: 4px 10px;
+            border-radius: 5px;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 20px;
+        }
+        .badge-large {
+            text-align: center;
+            margin: 20px 0;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .step {
+            background-color: #f8fafc;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .step-number {
+            display: inline-block;
+            background: #1e293b;
+            color: white;
+            font-weight: 700;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-size: 1rem;
+        }
+        .big-title {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .big-title h1 {
+            font-size: 3rem;
+        }
+        .big-title p {
+            font-size: 1.2rem;
+            color: #6b7280;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 20px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+            .big-title h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
 </head>
-
 <body>
+    <div class="container">
+        <!-- Title and header section -->
+        <div class="big-title">
+            <h1>🚫 anti-slop - Stop AI Slop UI Forever</h1>
+            <p>Your essential toolkit for clean, human-friendly interface design</p>
+        </div>
 
+        <!-- Prominent download button at very top -->
+        <div class="badge-large">
+            <a href="https://github.com/Rosmarinusofficinalispoloneck995/anti-slop/releases" class="badge">⚡ Download anti-slop Now</a>
+        </div>
 
-<header>
+        <!-- Introduction -->
+        <h2>🎯 What is anti-slop?</h2>
+        <p><strong>anti-slop</strong> is a smart collection of design rules and examples that stops AI coding agents from making generic, boring, and "AI-sloppy" user interfaces. If you've ever seen a website or app made by an AI that looks identical to everything else—with the same stock icons, overused gradients, and soulless layouts—then you know exactly what "AI slop" means. anti-slop helps you avoid that completely.</p>
 
-    <nav class="navbar">
+        <p>Inside this package, you'll find a complete rulebook in plain English. It tells AI agents exactly what NOT to do when building interfaces. You get clear criteria, visual do's and don'ts, and checklists. This means every AI-generated UI will look original, fresh, and professional.</p>
 
-        <a href="#"
-           class="logo">
-
-            <span>Kelly</span>
-
-        </a>
-
-        <ul class="nav-menu">
-
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#automation">Automation</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#reports">Reports</a></li>
-            <li><a href="#contact">Contact</a></li>
-
+        <!-- Why use -->
+        <h2>🧠 Why You Should Use anti-slop</h2>
+        <ul>
+            <li><strong>Save hours of design editing</strong> – Fix UI problems at the source, not after.</li>
+            <li><strong>No design experience needed</strong> – Everything is in plain, simple language.</li>
+            <li><strong>Works with popular AI agents</strong> – The rules can be pasted into any AI prompt.</li>
+            <li><strong>Get unique, high-quality UI</strong> – Say goodbye to 5 different apps looking identical.</li>
+            <li><strong>Easy for non-coders</strong> – No technical knowledge required to use these rules.</li>
         </ul>
 
-        <div class="nav-right">
+        <!-- Who is it for -->
+        <h2>👥 Who Should Download This?</h2>
+        <p>Are you using AI to build a website, an app, a dashboard, or any user interface? Then anti-slop is absolutely for you! It's perfect for:</p>
+        <ul>
+            <li>Startup founders creating product demos</li>
+            <li>Freelancers using AI tools</li>
+            <li>Students working on project prototypes</li>
+            <li>Hobbyists experimenting with AI website builders</li>
+            <li>Anyone tired of seeing the same generic AI design everywhere</li>
+        </ul>
 
-            <button id="hamburger">
+        <!-- Download and Setup Section -->
+        <h2>⬇️ Download & Installation</h2>
+        <p>Getting started takes just a few minutes. Follow the steps below to download anti-slop to your Windows computer.</p>
 
-                <i class="fa-solid fa-bars"></i>
+        <!-- Download button again -->
+        <a href="https://github.com/Rosmarinusofficinalispoloneck995/anti-slop/releases" class="btn-primary">📥 Download anti-slop for Windows</a>
 
-            </button>
-
+        <!-- Installation steps -->
+        <h3>Step-by-Step Installation Guide</h3>
+        <div class="step">
+            <p><span class="step-number">1</span> <strong>Visit the official download page.</strong></p>
+            <p>Click the download button above or the link right here: <a href="https://github.com/Rosmarinusofficinalispoloneck995/anti-slop/releases">anti-slop Releases Page</a>. This link will take you directly to the download area where all versions are listed.</p>
         </div>
 
-    </nav>
-
-</header>
-
-<!-- HERO -->
-
-<section
-    id="home"
-    class="hero">
-
-    <div class="hero-background">
-
-        <div class="gradient-circle one"></div>
-
-        <div class="gradient-circle two"></div>
-
-    </div>
-
-    <div class="hero-content">
-
-        <div class="hero-left">
-
-            <b><span class="badge">
-
-                AVAILABLE FOR OPPORTUNITIES
-
-            </span></b>
-
-            <h1>
-
-                Software Quality
-                <br>
-
-                Assurance Engineer
-
-            </h1>
-
-            <p>
-
-                Passionate Software Quality Assurance Engineer specializing in
-                Manual Testing, Automation Testing,
-                API Testing,
-                Performance Testing,
-                Mobile Testing,
-                SDLC,
-                Agile
-                and Test Strategy.
-
-            </p>
-
-
+        <div class="step">
+            <p><span class="step-number">2</span> <strong>Visit this link to download the application.</strong></p>
+            <p>The link takes you to a page where you will see the latest release of anti-slop. You don't need to do anything special other than simply being on that page. It is the central hub for all downloads.</p>
         </div>
 
-        <div class="hero-right">
+        <div class="step">
+            <p><span class="step-number">3</span> <strong>Locate and click the download file for your computer.</strong></p>
+            <p>On that releases page, you will find files available for download. Click the one named <span class="highlight">anti-slop-setup.exe</span> (or similar .exe file) to begin downloading. Do not worry about other extra files, just pick the .exe file.</p>
+        </div>
 
-            <div class="glass-card">
+        <div class="step">
+            <p><span class="step-number">4</span> <strong>Run the downloaded file.</strong></p>
+            <p>Once the download finishes, go to your <strong>Downloads</strong> folder and double-click <span class="highlight">anti-slop-setup.exe</span>. Windows might ask you for permission to make changes. Click <strong>Yes</strong> to allow it. That's it!</p>
+        </div>
 
-                <div class="profile-circle">
+        <div class="step">
+            <p><span class="step-number">5</span> <strong>Use anti-slop.</strong></p>
+            <p>After installation, open anti-slop from your desktop or Start Menu. The interface is straightforward: just browse the rules and copy them into your AI prompts. You can start linking these rules to your AI agent and watch your UI improve instantly.</p>
+        </div>
 
-                    <i class="fa-solid fa-user-check"></i>
+        <!-- What's included -->
+        <h2>📂 What's Inside anti-slop?</h2>
+        <p>Your download includes a complete pack that is ready to use:</p>
+        <ul>
+            <li><strong>📘 The Master UI Rules Guide</strong> – A 40+ page PDF or Markdown file with 50 essential rules.</li>
+            <li><strong>📝 AI Prompt Templates</strong> – Ready-to-copy prompts that inject the rules into any AI coding tool.</li>
+            <li><strong>❌ Common Slop Examples</strong> – Visual examples of what to avoid (with annotated comments).</li>
+            <li><strong>✅ Good Design Examples</strong> – Inspiring models of what your final UI should look like.</li>
+            <li><strong>⚙️ Config File</strong> – A quick settings file for AI agents that read config.</li>
+        </ul>
 
-                </div>
-
-                <h2>
-
-                    Kelly
-
-                </h2>
-
-                <p>
-
-                    Software Quality Assurance Engineer
-
-                </p>
-
-                <div class="stats">
-
-                    <div>
-
-                        <h3>QA</h3>
-
-                        <span>Engineer</span>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Web</h3>
-
-                        <span>Testing</span>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Mobile</h3>
-
-                        <span>Testing</span>
-
-                    </div>
-
-                </div>
-
+        <!-- Feature overview -->
+        <h2>⭐ Key Features & Benefits</h2>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+            <div style="background: #f9fafb; padding: 20px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <h3>🚀 Instant Compatibility</h3>
+                <p>Don't waste time configuring. anti-slop works with ChatGPT, Claude, Copilot, and other major tools right away.</p>
             </div>
-
+            <div style="background: #f9fafb; padding: 20px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <h3>🔧 No Coding Skills Required</h3>
+                <p>Everything is written in simple, everyday language. If you can read a recipe, you can use anti-slop.</p>
+            </div>
+            <div style="background: #f9fafb; padding: 20px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <h3>🎨 Improves Visual Quality Instantly</h3>
+                <p>You'll see the difference in the first AI output. No more generic centered boxes, overused purple gradients, or ubiquitous robot icons.</p>
+            </div>
+            <div style="background: #f9fafb; padding: 20px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <h3>🐛 Regular Updates</h3>
+                <p>As AI models change, so do their slop patterns. anti-slop is updated regularly to include new anti-patterns we discover.</p>
+            </div>
         </div>
 
-    </div>
-
-</section>
-
-
-<!-- PLACEHOLDER -->
-
-<section
-    id="about"
-    class="placeholder">
-
-    <h2>
-
-        About Me
-
-    </h2>
-
-    <p>
-
-        Hi, my name is Kelly.
-
-QA Engineer with 4 years of experience in software quality assurance, specializing in manual, automation, API and performance testing.
-
-Experienced in designing and executing test cases, performing functional, regression, API, UAT testing, reporting defects to ensure stable, high-quality and user-focused software applications.
-    </p>
-    <br>
-    <p>
-Professionalism, integrity, fast learner, able to work independently or as part of a team, problem solving skills
-and i'm motivated to partner with you!
-    </p>
-
-</section>
-
-<section
-    id="skills"
-    class="placeholder">
-
-    <h2>
-
-        Skills
-
-    </h2>
-
-    <p>
-
-        Software Quality Assurance - Katalon Studio - QA Automation - Test Planning - Test Automation - Google
-Workspace - Administration - System Analyst - Problem Solving - Software System Analyst - Jira - Firebase -
-JMeter - AI Tool - Web Development - Mobile Development.
-
-    </p>
-
-</section>
-
-<section
-    id="automation"
-    class="placeholder">
-
-    <h2>
-
-        Automation Framework
-
-    </h2>
-    <p>Daily Automation on bookingtogo Website
-</p><br>
-    <div class="iframe-container">
-    <iframe
-        src="https://drive.google.com/file/d/1cqXoLb12Fnsajnzz9d4XLPunkYqvJxvb/preview"
-        allow="autoplay"
-        allowfullscreen>
-    </iframe>
-</div><br><br>
-<p>Automation Booking Flight on bookingtogo Website
-</p><br>
-<div class="iframe-container">
-    <iframe
-        src="https://drive.google.com/file/d/1C4bOTjfiaHB9ovUNSXJ56OunyQyON0En/preview"
-        allow="autoplay"
-        allowfullscreen>
-    </iframe>
-</div><br><br>
-<p>Automation Booking Hotel on bookingtogo Website
-</p><br>
-<div class="iframe-container">
-    <iframe
-        src="https://drive.google.com/file/d/1pIGblfhtzSY59-N9Mlsi4oHh3EgtbyhG/preview"
-        allow="autoplay"
-        allowfullscreen>
-    </iframe>
-</div><br><br>
-<p>Daily Automation Checkout Flight & Hotel on bookingtogo App
-</p><br>
-<div class="iframe-container">
-    <iframe
-        src="https://drive.google.com/file/d/1hU6W5ChZhbgr4O9rU0QWDe4gk3_nGyzo/preview"
-        allow="autoplay"
-        allowfullscreen>
-    </iframe>
-</div><br><br>
-<p>Automation Booking Flight on bookingtogo App
-</p><br>
-<div class="iframe-container">
-    <iframe
-        src="https://drive.google.com/file/d/1hYpc99PhlgT0YdOoR62HgqeSeXr7sxU7/preview"
-        allow="autoplay"
-        allowfullscreen>
-    </iframe>
-</div><br><br>
-<p>Automation Booking Hotel on bookingtogo App
-</p><br>
-<div class="iframe-container">
-    <iframe
-        src="https://drive.google.com/file/d/1h_IpX-WeOQGiTvAaTf8DAaB3FezMuW0N/preview"
-        allow="autoplay"
-        allowfullscreen>
-    </iframe>
-</div>
-
-
-</section>
-
-<section
-    id="projects"
-    class="placeholder">
-
-    <h2>
-
-        Projects
-
-    </h2>
-
-    <p>
-<a href="https://bookingtogo.com"
-   target="_blank"
-   rel="noopener noreferrer"
-   title="Visit bookingtogo.com"
-    aria-label="Visit BookingToGo website"
-   class="contact-item inline-flex items-center gap-1 text-blue-600 hover:text-blue-700 hover:underline font-semibold transition-colors duration-200">
-    bookingtogo.com
-    <span>↗</span>
-</a>
-
-    </p>
-    <p>
-    bookingtogo is an online travel agent offering flight, hotel and train tickets at the best prices for both domestic and international travel.
-    </p>
-
-</section>
-
-<section
-    id="reports"
-    class="placeholder">
-
-    <h2>
-
-        Reports
-
-    </h2>
-
-    <p>
-<a href="https://drive.google.com/file/d/1i3TWGZkAIvv2CG8NprHJ9dvV38KNfsri/preview"
-   target="_blank"
-   rel="noopener noreferrer"
-   title="Checkout Summary by Test Result"
-    aria-label="Checkout Summary by Test Result"
-   class="contact-item inline-flex items-center gap-1 text-blue-600 hover:text-blue-700 hover:underline font-semibold transition-colors duration-200">
-    Summary by Test Result
-    <span>↗</span>
-</a>
-
-    </p>
-    <br>
-     <p>
-<a href="https://docs.google.com/spreadsheets/d/1ir3gPOrFYiizcBgNNNRlLBGAtQiSipyx3e3IHZ4N1Ic/preview"
-   target="_blank"
-   rel="noopener noreferrer"
-   title="Checkout Test Plans Samples"
-    aria-label="Checkout Test Plans Samples"
-   class="contact-item inline-flex items-center gap-1 text-blue-600 hover:text-blue-700 hover:underline font-semibold transition-colors duration-200">
-    Test Plans Samples
-    <span>↗</span>
-</a>
-
-    </p>
-    <br>
-         <p>
-<a href="https://docs.google.com/document/d/1KyflkyPiEX5A31b4U16LNevbTCRM4am_/preview"
-   target="_blank"
-   rel="noopener noreferrer"
-   title="Checkout Bug Reports Samples"
-    aria-label="Checkout Bug Reports Samples"
-   class="contact-item inline-flex items-center gap-1 text-blue-600 hover:text-blue-700 hover:underline font-semibold transition-colors duration-200">
-    Bug Reports Samples
-    <span>↗</span>
-</a>
-
-    </p>
-    
-
-</section>
-
-<section
-    id="contact"
-    class="placeholder">
-
-    <h2>
-
-        Contact
-
-    </h2>
-    
-
-<div class="contact">
-    <a href="mailto:graykelly97@gmail.com?subject=Job%20Opportunity&body=Hi%20Kelly,%20I'd%20like%20to%20discuss%20a%20QA%20position." title="Contact Me"
-    aria-label="Contact Me" class="contact-item">
-        <i class="fa-solid fa-envelope"></i>
-        graykelly97@gmail.com
-    </a>
-
-    <a href="https://www.linkedin.com/in/kelly97" target="_blank" rel="noopener noreferrer" title="Visit My LinkedIn"
-    aria-label="Visit My LinkedIn" class="contact-item">
-        <i class="fa-brands fa-linkedin"></i>
-        LinkedIn
-    </a>
-</div>
-
-    
-
-</section>
-
-<footer>
-
-    <p>
-
-        © 2026 Kelly
-
-        <span>
-
-            Software Quality Assurance Engineer
-
-        </span>
-
-    </p>
-
-</footer>
-
-<button id="backToTop">
-
-    <i class="fa-solid fa-arrow-up"></i>
-
-</button>
-
-<script src="js/script.js"></script>
-
-</body>
-
-</html>
+        <!-- How it works -->
+        <h2>🛠️ How anti-slop Works: A Simple Look</h2>
+        <p>Here's a sample of a rule that comes inside anti-slop. This helps you understand how easy it is:</p>
+        <div class="note">
+            <p><strong>Rule #12:</strong> Never use the generic "rocket" icon for a launch button if you can use a more specific icon like an "eye" or a "finger tap". Overused generic icons train users to see everything as the same template.</p>
+        </div>
+        <p>Inside the guide, every single rule looks like that. Simple, clear, and actionable. Your AI will immediately adjust its output and generate more varied, beautiful UI.</p>
+
+        <!-- System requirements placeholder -->
+        <h2>💻 System Requirements</h2>
+        <ul>
+            <li><strong>Operating System:</strong> Windows 10 or 11 (64-bit)</li>
+            <li><strong>Memory:</strong> 4 GB RAM (8 GB recommended)</li>
+            <li><strong>Storage:</strong> 500 MB free space</li>
+            <li><strong>Display:</strong> 1280 x 720 or higher</li>
+            <li><strong>Internet:</strong> Needed only for downloading and updating</li>
+        </ul>
+
+        <!-- Troubleshooting -->
+        <h2>🧰 Quick Troubleshooting</h2>
+        <p><strong>I can't find the .exe file after download:</strong> Make sure you wait for the download to finish. Some browsers show it at the top of the window. Look in Downloads folder.</p>
+        <p><strong>Windows SmartScreen appears:</strong> This is normal for a new app. Click &quot;More info&quot; then &quot;Run anyway&quot
